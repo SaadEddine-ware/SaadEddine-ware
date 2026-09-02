@@ -4,7 +4,7 @@
 
 **Systems programmer. Full-stack builder. Education technology enthusiast.**
 
-I build tools that solve real problems — from C++ plugin architectures to production SaaS platforms.
+I build tools that solve real problems   from C++ plugin architectures to production SaaS platforms.
 Every project in my profile is something I actually built and use.
 
 [![GitHub](https://img.shields.io/badge/-SaadEddine--ware-181717?style=for-the-badge&logo=github)](https://github.com/SaadEddine-ware)
@@ -28,7 +28,7 @@ Education Technology   →  Animated video generation, AI-powered search, deskto
 
 ## Featured Projects
 
-### AlBab — C++20 Plugin-Based Academic Workspace
+### AlBab   C++20 Plugin-Based Academic Workspace
 > A desktop application built from scratch with 10 plugins, a custom type system, Shunting-Yard expression parser, 3D surface rendering with painter's algorithm, and multi-provider AI search. No borrowed abstractions.
 
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
@@ -38,18 +38,18 @@ Education Technology   →  Animated video generation, AI-powered search, deskto
 <details>
 <summary>What's inside</summary>
 
-- **Custom plugin loader** — C ABI (`dlopen`/`LoadLibrary`) with `create_plugin`/`destroy_plugin` function pointers
-- **Shunting-Yard parser** — Dijkstra's algorithm for infix → RPN conversion with 22 math functions
-- **3D renderer** — Painter's algorithm for depth-sorted surface plots without a Z-buffer
-- **AI search** — 7 providers with auto-fallback chain (DuckDuckGo → Ollama → OpenAI)
-- **Dynamic type system** — `std::any`-based type erasure with runtime reflection
-- **i18n** — English + Arabic with fallback chains
+- **Custom plugin loader**   C ABI (`dlopen`/`LoadLibrary`) with `create_plugin`/`destroy_plugin` function pointers
+- **Shunting-Yard parser**   Dijkstra's algorithm for infix → RPN conversion with 22 math functions
+- **3D renderer**   Painter's algorithm for depth-sorted surface plots without a Z-buffer
+- **AI search**   7 providers with auto-fallback chain (DuckDuckGo → Ollama → OpenAI)
+- **Dynamic type system**   `std::any`-based type erasure with runtime reflection
+- **i18n**   English + Arabic with fallback chains
 
 </details>
 
 ---
 
-### MainPixel — Production SaaS School Platform
+### MainPixel   Production SaaS School Platform
 > Multi-tenant school management system deployed on production infrastructure with real students, real grades, and real classrooms. 5 components, 19 models, 19 API routes.
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -59,18 +59,18 @@ Education Technology   →  Animated video generation, AI-powered search, deskto
 <details>
 <summary>Architecture</summary>
 
-- **Backend** — FastAPI + SQLAlchemy async + PostgreSQL 16 + Redis 7
-- **Web** — React 19 + TypeScript + Vite 8 + TailwindCSS 4
-- **Mobile** — React Native 0.86 + Expo 57
-- **Desktop** — 2 CustomTkinter apps (Admin + Teacher) with AES-GCM encrypted TCP protocol
-- **Multi-tenancy** — `school_id` UUID FK on every table, middleware-enforced isolation
-- **Moroccan curriculum** — Pre-seeded Primary, Middle, and 18 Lycee branches
+- **Backend**   FastAPI + SQLAlchemy async + PostgreSQL 16 + Redis 7
+- **Web**   React 19 + TypeScript + Vite 8 + TailwindCSS 4
+- **Mobile**   React Native 0.86 + Expo 57
+- **Desktop**   2 CustomTkinter apps (Admin + Teacher) with AES-GCM encrypted TCP protocol
+- **Multi-tenancy**   `school_id` UUID FK on every table, middleware-enforced isolation
+- **Moroccan curriculum**   Pre-seeded Primary, Middle, and 18 Lycee branches
 
 </details>
 
 ---
 
-### pdf2video — PDF to Animated Video Converter
+### pdf2video   PDF to Animated Video Converter
 > Extract text from PDFs, generate Manim animation code, render production-quality MP4 videos. Supports scanned PDFs via Tesseract OCR.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
@@ -80,9 +80,9 @@ Education Technology   →  Animated video generation, AI-powered search, deskto
 <details>
 <summary>Pipeline</summary>
 
-1. **Extract** — pdfplumber for digital PDFs, PyMuPDF + Tesseract for scanned docs
-2. **Generate** — Produces standalone Manim .py files with title, bullet, and summary scenes
-3. **Render** — Manim renders scenes individually, ffmpeg concatenates into H.264 MP4
+1. **Extract**   pdfplumber for digital PDFs, PyMuPDF + Tesseract for scanned docs
+2. **Generate**   Produces standalone Manim .py files with title, bullet, and summary scenes
+3. **Render**   Manim renders scenes individually, ffmpeg concatenates into H.264 MP4
 
 Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K60)
 
@@ -90,7 +90,7 @@ Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K
 
 ---
 
-### Vulnledger — SBOM Vulnerability Scanner
+### Vulnledger   SBOM Vulnerability Scanner
 > Zero-database vulnerability scanner. Generates CycloneDX SBOMs via Syft, queries OSV.dev live across 20+ ecosystems. Terminal UI with half-block Unicode art.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
@@ -103,7 +103,7 @@ Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K
 
 | Project | What It Does | Tech |
 |---------|-------------|------|
-| **[Offline-AI-code-reviewer](https://github.com/SaadEddine-ware/Offline-AI-code-reviewer)** | Static code review — regex + AST analysis, no cloud, no API keys | Python, AST |
+| **[Offline-AI-code-reviewer](https://github.com/SaadEddine-ware/Offline-AI-code-reviewer)** | Static code review   regex + AST analysis, no cloud, no API keys | Python, AST |
 | **[Reverse-Turing-test](https://github.com/SaadEddine-ware/Reverse-Turing-test)** | Scores code on how likely it is AI-generated. Challenge mode included | Python |
 | **[Git-graveyard](https://github.com/SaadEddine-ware/Git-graveyard)** | Finds abandoned branches, dead code, stashes, reverts in any git repo | Python |
 | **[GitHub-profile-RTS-game](https://github.com/SaadEddine-ware/GitHub-profile-RTS-game)** | Terminal RTS game using your GitHub repos as buildings | Python, curses |
@@ -112,7 +112,7 @@ Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K
 | **[Self-deleting-code-editor](https://github.com/SaadEddine-ware/Self-deleting-code-editor)** | Terminal editor where text decays from the left. Keep typing or lose it | Python, curses |
 | **[Bug-Oracle](https://github.com/SaadEddine-ware/Bug-Oracle)** | Dramatic fortune-teller that "predicts" bugs with theatrical flair | Python |
 | **[Procrastination-Simulator](https://github.com/SaadEddine-ware/Procrastination-Simulator)** | Fake productivity simulator with animated progress bars | Python |
-| **[uigen](https://github.com/SaadEddine-ware/uigen)** | Write UI logic once, deploy anywhere — generates HTML, React, Flask, Django | Python |
+| **[uigen](https://github.com/SaadEddine-ware/uigen)** | Write UI logic once, deploy anywhere   generates HTML, React, Flask, Django | Python |
 
 ---
 
