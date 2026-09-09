@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hey, I'm SaadEddine 👋
+# Hey, I'm SaadEddine
 
 **Systems programmer. Full-stack builder. Education technology enthusiast.**
 
-I build tools that solve real problems — from C++20 plugin architectures to production SaaS platforms, AI-powered systems, and creative developer tools.
+I build tools that solve real problems — from C++20 plugin architectures to production SaaS platforms, AI-powered systems, and developer tools.
 Every project in my profile is something I actually built and use.
 
 [![GitHub](https://img.shields.io/badge/-SaadEddine--ware-181717?style=for-the-badge&logo=github)](https://github.com/SaadEddine-ware)
@@ -28,9 +28,9 @@ Education Technology   →  Animated video generation, interactive learning apps
 
 ---
 
-## 🎯 Featured Projects
+## Featured Projects
 
-### 🧠 ABSOLUTE — AI CLI with Neural Memory
+### ABSOLUTE — AI CLI with Neural Memory
 > Brain-inspired memory system for terminal workflows. Learns from your commands, context, and decisions to provide contextual intelligence in CLI environments.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -38,22 +38,22 @@ Education Technology   →  Animated video generation, interactive learning apps
 ![CLI](https://img.shields.io/badge/CLI-Tools-00D9FF)
 
 **Featured In:** AI development tools ecosystem  
-**Links:** [Repository](https://github.com/SaadEddine-ware/absolute)
+**Repository:** [absolute](https://github.com/SaadEddine-ware/absolute)
 
 ---
 
-### 🧠 Neural Memory — Brain-Inspired AI Memory for OpenCode
+### Neural Memory — Brain-Inspired AI Memory for OpenCode
 > Semantic memory system inspired by neuroscience. Indexing, retrieval, and context management for AI-powered development platforms. Used in production.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Vector DB](https://img.shields.io/badge/Vector-Database-FF6B6B)
 ![Semantic Search](https://img.shields.io/badge/Semantic-Search-00D9FF)
 
-**Links:** [Repository](https://github.com/SaadEddine-ware/neural-memory)
+**Repository:** [neural-memory](https://github.com/SaadEddine-ware/neural-memory)
 
 ---
 
-### 📚 AlBab — C++20 Plugin-Based Academic Workspace
+### AlBab — C++20 Plugin-Based Academic Workspace
 > Desktop application built from scratch with 10 plugins, custom type system, Shunting-Yard expression parser, 3D surface rendering, and multi-provider AI search. No frameworks, pure architecture.
 
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
@@ -73,11 +73,11 @@ Education Technology   →  Animated video generation, interactive learning apps
 
 </details>
 
-**Links:** [Repository](https://github.com/SaadEddine-ware/AlBab-app)
+**Repository:** [AlBab-app](https://github.com/SaadEddine-ware/AlBab-app)
 
 ---
 
-### 🏫 MainPixel — Production SaaS School Platform
+### MainPixel — Production SaaS School Platform
 > Multi-tenant school management system deployed on production infrastructure with real students, real grades, and real classrooms. 5 components, 19 data models, 19 API routes.
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -97,11 +97,11 @@ Education Technology   →  Animated video generation, interactive learning apps
 
 </details>
 
-**Links:** [Repository](https://github.com/SaadEddine-ware/MainPixel)
+**Repository:** [MainPixel](https://github.com/SaadEddine-ware/MainPixel)
 
 ---
 
-### 🎬 pdf2video — PDF to Animated Video Converter
+### pdf2video — PDF to Animated Video Converter
 > Extract text from PDFs, generate Manim animation code, render production-quality MP4 videos. Supports scanned PDFs via Tesseract OCR. Used for course conversion.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
@@ -119,12 +119,12 @@ Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K
 
 </details>
 
-**Links:** [Repository](https://github.com/SaadEddine-ware/pdf2video)
+**Repository:** [pdf2video](https://github.com/SaadEddine-ware/pdf2video)
 
 ---
 
-### 🔒 Vulnledger — SBOM Vulnerability Scanner
-> Zero-database vulnerability scanner. Generates CycloneDX/SPDX SBOMs via Syft, queries OSV.dev live across 20+ ecosystems. Terminal UI with half-block Unicode art.
+### Vulnledger — SBOM Vulnerability Scanner
+> Zero-database vulnerability scanner. Generates CycloneDX/SPDX SBOMs via Syft, queries OSV.dev live across 20+ ecosystems. Terminal UI with production-grade analysis.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![AGPL](https://img.shields.io/badge/License-AGPL--3.0-blue)
@@ -134,17 +134,16 @@ Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K
 - 20+ package ecosystem support (npm, pip, maven, composer, etc.)
 - CycloneDX + SPDX SBOM generation
 - Live vulnerability querying (no local databases)
-- Terminal UI with Unicode graphics
 - Multi-language project scanning
 
-**Links:** [Repository](https://github.com/SaadEddine-ware/Vulnledger)
+**Repository:** [Vulnledger](https://github.com/SaadEddine-ware/Vulnledger)
 
 ---
 
-## 🛠️ Developer Tools & Utilities
+## Developer Tools & Utilities
 
-| Project | What It Does | Tech |
-|---------|-------------|------|
+| Project | What It Does | Technology |
+|---------|-------------|-----------|
 | **[uigen](https://github.com/SaadEddine-ware/uigen)** | Write UI logic once, deploy anywhere — generates HTML, React, Flask, Django UIs from Python | Python, Code Generation |
 | **[Offline-AI-code-reviewer](https://github.com/SaadEddine-ware/Offline-AI-code-reviewer)** | Static code review via regex + AST analysis, no cloud, no API keys | Python, AST |
 | **[Reverse-Turing-test](https://github.com/SaadEddine-ware/Reverse-Turing-test)** | Scores code on how likely it is AI-generated. Challenge mode included | Python, ML |
@@ -155,10 +154,10 @@ Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K
 
 ---
 
-## 🎮 Creative & Experimental Projects
+## Creative & Experimental Projects
 
-| Project | Concept | Tech |
-|---------|---------|------|
+| Project | Concept | Technology |
+|---------|---------|-----------|
 | **[GitHub-profile-RTS-game](https://github.com/SaadEddine-ware/GitHub-profile-RTS-game)** | Terminal RTS game where your GitHub repos are buildings | Python, curses |
 | **[Self-deleting-code-editor](https://github.com/SaadEddine-ware/Self-deleting-code-editor)** | Terminal editor where text decays from the left. Keep typing or lose it | Python, curses |
 | **[Procrastination-Simulator](https://github.com/SaadEddine-ware/Procrastination-Simulator)** | Fake productivity simulator with animated progress bars | Python |
@@ -168,7 +167,7 @@ Quality presets: `ql` (480p15) → `qm` (720p30) → `qh` (1080p60) → `qk` (4K
 
 ---
 
-## Tech Stack
+## Technology Stack
 
 <div align="center">
 
@@ -210,7 +209,7 @@ I build with intent:
 
 ---
 
-## GitHub Stats
+## GitHub Statistics
 
 <div align="center">
 
