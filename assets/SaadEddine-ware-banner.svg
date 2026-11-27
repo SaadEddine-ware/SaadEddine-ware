@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">SaadEddine-ware profile banner</title>
+  <desc id="desc">Dark technical banner with a connected project map covering systems, SaaS, tooling, AI memory, and education technology.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b0e"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ffcc"/>
+      <stop offset="100%" stop-color="#ff2e88"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1b242c" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .flow { stroke-dasharray: 8 10; animation: dash 1.6s linear infinite; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes dash { to { stroke-dashoffset: -36; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .flow,.pulse { animation: none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.55"/>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#2a343d" stroke-width="2"/>
+  <g transform="translate(46 52)">
+    <rect width="92" height="92" rx="18" fill="#0f171c" stroke="url(#edge)" stroke-width="2"/>
+    <text x="46" y="61" text-anchor="middle" font-size="40" font-weight="700" fill="#00ffcc" filter="url(#glow)">SE</text>
+  </g>
+  <text x="162" y="91" font-size="52" font-weight="700" fill="#e6edf3">SAAD EDDINE</text>
+  <text x="482" y="91" font-size="18" font-weight="700" fill="#00ffcc">GITHUB PROFILE</text>
+  <text x="164" y="126" font-size="16" fill="#8b949e">Systems, full-stack platforms, developer tools, AI memory, and education technology.</text>
+  <path d="M180 216 H300" stroke="#00ffcc" stroke-width="2" fill="none" class="flow"/>
+  <g transform="translate(58 188)">
+    <rect width="122" height="56" rx="11" fill="#0f171c" stroke="#00ffcc"/>
+    <text x="16" y="24" font-size="12" fill="#00ffcc">BUILD</text>
+    <text x="16" y="44" font-size="15" fill="#e6edf3">systems + tools</text>
+  </g>
+  <g transform="translate(300 188)">
+    <rect width="150" height="56" rx="11" fill="#0f171c" stroke="#2a343d"/>
+    <text x="16" y="24" font-size="12" fill="#8b949e">PLATFORMS</text>
+    <text x="16" y="44" font-size="15" fill="#e6edf3">MainPixel</text>
+  </g>
+  <g transform="translate(474 188)">
+    <rect width="178" height="56" rx="11" fill="#0f171c" stroke="#2a343d"/>
+    <text x="16" y="24" font-size="12" fill="#8b949e">AI MEMORY</text>
+    <text x="16" y="44" font-size="15" fill="#e6edf3">neural-memory</text>
+  </g>
+  <g transform="translate(676 188)">
+    <rect width="154" height="56" rx="11" fill="#0f171c" stroke="#2a343d"/>
+    <text x="16" y="24" font-size="12" fill="#8b949e">TOOLING</text>
+    <text x="16" y="44" font-size="15" fill="#e6edf3">uigen / xbrt</text>
+  </g>
+  <g transform="translate(854 188)">
+    <rect width="288" height="56" rx="11" fill="#0f171c" stroke="#ff2e88"/>
+    <text x="16" y="24" font-size="12" fill="#ff2e88">EDUCATION</text>
+    <text x="16" y="44" font-size="15" fill="#e6edf3">pdf2video / Vulnledger</text>
+  </g>
+  <circle cx="1100" cy="74" r="5" fill="#28c840" class="pulse"/>
+  <text x="1114" y="79" font-size="13" fill="#28c840">open source</text>
+  <text x="58" y="286" font-size="13" fill="#8b949e">Python  |  TypeScript  |  C++  |  FastAPI  |  React  |  Cloudflare Workers</text>
+</svg>
